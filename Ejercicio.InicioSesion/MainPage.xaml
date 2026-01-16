@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio.InicioSesion.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+        Padding="30,0"
+        Spacing="25">
+            <Image
+            Source="dotnet_bot.png"
+            HeightRequest="185"
+            Aspect="AspectFit"
+            SemanticProperties.Description="dot net bot in a submarine number ten" />
+
+            <Label
+            Text="Hello, World!"
+            Style="{StaticResource Headline}"
+            SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+            Text="Iniciar Sesion"
+            Style="{StaticResource SubHeadline}"
+            SemanticProperties.HeadingLevel="Level2"
+            SemanticProperties.Description=" " />
+
+            <Label Text="Nombre de usuario" />
+            <Entry Placeholder="Usuario" x:Name="EntryUsuario" />
+
+            <Label Text="Contraseña" />
+            <Entry Placeholder="Contraseña" x:Name="EntryContrasena" IsPassword="True" />
+
+            <Button
+            Text="Iniciar Sesión" 
+            Clicked="Button_Clicked"
+            />
+
+            <ActivityIndicator
+            x:Name="ActivityIndicatorControl"
+            IsRunning="False"
+            Color="Blue"
+            WidthRequest="50"
+            HeightRequest="50"
+            HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

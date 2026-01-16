@@ -1,0 +1,43 @@
+<Solution>
+  <Project Path="Ejercicio.InicioSesion/Ejercicio.InicioSesion.csproj" Id="c0b04dca-e98c-4978-8241-0728c6a5dc26">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="Ejercicio.RFC/Ejercicio.RFC.csproj" Id="a60b509e-066d-4e97-aba1-f03133496092">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="Ejercicio01/Ejercicio01.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="Ejercicio02/Ejercicio02.csproj" Id="94eb320d-94a8-432b-ad5e-79d4c3f70cb6">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="HolaMundo.Controles01/HolaMundo.Controles01.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="HolaMundo.ControlesV2/HolaMundo.ControlesV2.csproj" Id="3b8add14-0ef2-4e13-acfe-2d7c2273780f">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="HolaMundo.DatePicker/HolaMundo.DatePicker.csproj" Id="f46785ce-33de-4b79-b50f-071a687b9b9d">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="HolaMundo.DisplayAlert/HolaMundo.DisplayAlert.csproj" Id="7c48cdd3-c7e0-4a3f-b8a4-8268203917e9" />
+  <Project Path="HolaMundo.Imagen/HolaMundo.Imagen.csproj" Id="f13fd871-4f75-4653-a043-57553e4c3990">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="HolaMundo.IndicadorDeActividad/HolaMundo.IndicadorDeActividad.csproj" Id="7102d78b-9c89-4870-b223-4505952b8e72">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="HolaMundo.InicioDeSesion/HolaMundo.InicioDeSesion.csproj" Id="776087be-ea7c-486c-9251-a35a772de513">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="HolaMundo.MenuHamburguesa/HolaMundo.MenuHamburguesa.csproj" Id="9652c057-0344-4ac9-8b7c-eeae8a2d7346">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="HolaMundo.Navegacion/HolaMundo.Navegacion.csproj" Id="5dfce20c-9acd-43d3-9eb7-1623ee6f62c9">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="HolaMundo.Toast01/HolaMundo.Toast01.csproj" Id="c5b29156-0d94-46b8-8046-f9d204aa5010" />
+  <Project Path="HolaMundo/HolaMundo.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio02.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label Text="Suma" FontSize="25"/>
+            <Label Text="de dos números" />
+
+            <Label Text="Primer número" />
+            <Entry Placeholder="Número 1" x:Name="EntryNumero1" Keyboard="Numeric" />
+
+            <Label Text="Segundo número" />
+            <Entry Placeholder="Número 2" x:Name="EntryNumero2" Keyboard="Numeric" />
+
+            <Button
+                Text="Sumar"
+                Clicked="Button_Clicked"
+                />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
